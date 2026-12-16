@@ -22,10 +22,10 @@ This project and everyone participating in it is governed by our [Code of Conduc
 
 1. Fork the repository
 2. Clone your fork: git clone https://github.com/YOUR_USERNAME/nosql-document-store.git
-3. Create a branch: git checkout -b feature/your-feature-name
+3. Create a branch from `test`: git checkout -b <type>/<issue>-<slug> origin/test
 4. Make your changes
 5. Run tests and linting
-6. Push to your fork and submit a Pull Request
+6. Push to your fork and submit a Pull Request into `test`
 
 ## How to Contribute
 
@@ -129,28 +129,30 @@ Use the appropriate issue template:
 
 Follow [Conventional Commits](https://www.conventionalcommits.org/):
 
-\\\
+```
 <type>[optional scope]: <description>
 
 [optional body]
 
 [optional footer(s)]
-\\\
+```
 
-Types: eat, ix, docs, style, efactor, 	est, chore, perf
+Types: `feat fix chore docs test refactor perf ci build style security sync` (`sync/*` is used by the back-merge automation).
 
 Examples:
-- eat: add new retry policy configuration
-- ix: handle null pointer in circuit breaker
+- feat: add new retry policy configuration
+- fix: handle null pointer in circuit breaker
 - docs: update installation instructions
 
 ### Branch Naming
 
-- eature/<short-description> - New features
-- ix/<short-description> - Bug fixes
-- docs/<short-description> - Documentation updates
-- efactor/<short-description> - Code refactoring
-- 	est/<short-description> - Test additions
+Branches are named `<type>/<issue>-<slug>`, branched from `test`, and opened as a pull request into `test` (`Closes #<issue>`). Changes are promoted `test` → `preview` → `main`.
+
+- feat/<issue>-<slug> - New features
+- fix/<issue>-<slug> - Bug fixes
+- docs/<issue>-<slug> - Documentation updates
+- refactor/<issue>-<slug> - Code refactoring
+- test/<issue>-<slug> - Test additions
 
 ## Recognition
 
