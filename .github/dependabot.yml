@@ -18,5 +18,7 @@ updates:
       - "github-actions"
     commit-message:
       prefix: "deps(actions)"
+    cooldown:
+      default-days: 7
 
   # GitHub Actions (always included)
